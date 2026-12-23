@@ -1,2 +1,2 @@
-# privacy-poly
+# privacy-policy
 Official Privacy Policy — Cricket Games
